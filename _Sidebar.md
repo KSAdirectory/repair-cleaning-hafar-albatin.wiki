@@ -30,3 +30,4 @@
 - [تنظيف كنب ومجالس بالبخار حفر الباطن](cleaning-sofa-majlis-bkhar-hafar-albatin)
 - [تنظيف وتعقيم خزانات المياه بحفر الباطن](cleaning-sanitizing-tanks-water-hafar-albatin)
 - [جلي وتلميع رخام وبلاط حفر الباطن](polishing-wtlmya-marble-tiles-hafar-albatin)
+- [شركة مكافحة حشرات في حفر الباطن](pest-control-hafar-albatin)
