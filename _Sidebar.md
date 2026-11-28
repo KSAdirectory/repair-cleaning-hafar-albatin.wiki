@@ -35,3 +35,4 @@
 - [مكافحة النمل الأبيض والدفان حفر الباطن](control-ants-abyd-dfan-hafar-albatin)
 - [مكافحة بق الفراش والصراصير بحفر الباطن](control-bedbug-frash-cockroach-hafar-albatin)
 - [شركة مكافحة فئران وقوارض حفر الباطن](control-fyran-rodents-hafar-albatin)
+- [شراء أثاث مستعمل في حفر الباطن](shra-furniture-mstaml-hafar-albatin)
