@@ -8,3 +8,4 @@
 - [غسيل مكيفات سبليت بحفر الباطن](ghsyl-ac-sblyt-hafar-albatin)
 - [فني تكييف وتبريد حفر الباطن](technician-ac-wtbryd-hafar-albatin)
 - [تعبئة فريون مكيفات حفر الباطن](tabyh-frywn-ac-hafar-albatin)
+- [تصليح مكيفات مركزية وسبليت بحفر الباطن](ac-repair-mrkzyh-wsblyt-hafar-albatin)
