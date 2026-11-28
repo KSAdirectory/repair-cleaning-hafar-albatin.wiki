@@ -22,3 +22,4 @@ Welcome to the repair-cleaning-hafar-albatin wiki!
 - [تصليح وحدات تبريد وكمبروسر حفر الباطن](repair-whdat-tbryd-wkmbrwsr-hafar-albatin) — [https://top-cleaners.net/services/cold-rooms/hafar-al-batin/](https://top-cleaners.net/services/cold-rooms/hafar-al-batin/)
 - [صيانة معدات مطاعم في حفر الباطن](repair-madat-mtaam-hafar-albatin) — [https://top-cleaners.net/services/restaurant-equipment/hafar-al-batin/](https://top-cleaners.net/services/restaurant-equipment/hafar-al-batin/)
 - [صيانة معدات مطابخ مركزية وكافيهات بحفر الباطن](repair-madat-mtabkh-mrkzyh-wkafyhat-hafar) — [https://top-cleaners.net/services/restaurant-equipment/hafar-al-batin/](https://top-cleaners.net/services/restaurant-equipment/hafar-al-batin/)
+- [تنظيف مداخن وهود المطاعم حفر الباطن](cleaning-mdakhn-whwd-mtaam-hafar-albatin) — [https://top-cleaners.net/services/restaurant-equipment/hafar-al-batin/](https://top-cleaners.net/services/restaurant-equipment/hafar-al-batin/)

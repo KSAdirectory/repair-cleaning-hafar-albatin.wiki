@@ -23,3 +23,4 @@
 - [تصليح وحدات تبريد وكمبروسر حفر الباطن](repair-whdat-tbryd-wkmbrwsr-hafar-albatin)
 - [صيانة معدات مطاعم في حفر الباطن](repair-madat-mtaam-hafar-albatin)
 - [صيانة معدات مطابخ مركزية وكافيهات بحفر الباطن](repair-madat-mtabkh-mrkzyh-wkafyhat-hafar)
+- [تنظيف مداخن وهود المطاعم حفر الباطن](cleaning-mdakhn-whwd-mtaam-hafar-albatin)
