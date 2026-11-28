@@ -22,3 +22,4 @@
 - [فني غرف تبريد للمطاعم والمستودعات حفر الباطن](technician-ghrf-tbryd-llmtaam-mstwdaat-hafar)
 - [تصليح وحدات تبريد وكمبروسر حفر الباطن](repair-whdat-tbryd-wkmbrwsr-hafar-albatin)
 - [صيانة معدات مطاعم في حفر الباطن](repair-madat-mtaam-hafar-albatin)
+- [صيانة معدات مطابخ مركزية وكافيهات بحفر الباطن](repair-madat-mtabkh-mrkzyh-wkafyhat-hafar)
