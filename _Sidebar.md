@@ -17,3 +17,4 @@
 - [فني صيانة غسالات اتوماتيك بحفر الباطن](technician-repair-ghsalat-atwmatyk-hafar-albatin)
 - [صيانة نشافات ملابس حفر الباطن](repair-nshafat-mlabs-hafar-albatin)
 - [إصلاح أعطال الغسالات الأوتوماتيكية حفر الباطن](aslah-aatal-ghsalat-awtwmatykyh-hafar-albatin)
+- [صيانة غرف تبريد وتجميد في حفر الباطن](repair-ghrf-tbryd-wtjmyd-hafar-albatin)
