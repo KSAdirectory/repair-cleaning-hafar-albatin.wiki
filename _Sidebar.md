@@ -28,3 +28,4 @@
 - [شركة تنظيف منازل في حفر الباطن](cleaning-home-hafar-albatin)
 - [شركة تنظيف فلل وشقق بحفر الباطن](cleaning-villa-apartments-hafar-albatin)
 - [تنظيف كنب ومجالس بالبخار حفر الباطن](cleaning-sofa-majlis-bkhar-hafar-albatin)
+- [تنظيف وتعقيم خزانات المياه بحفر الباطن](cleaning-sanitizing-tanks-water-hafar-albatin)
