@@ -21,3 +21,4 @@
 - [إنشاء وتركيب غرف تبريد بحفر الباطن](ansha-installation-ghrf-tbryd-hafar-albatin)
 - [فني غرف تبريد للمطاعم والمستودعات حفر الباطن](technician-ghrf-tbryd-llmtaam-mstwdaat-hafar)
 - [تصليح وحدات تبريد وكمبروسر حفر الباطن](repair-whdat-tbryd-wkmbrwsr-hafar-albatin)
+- [صيانة معدات مطاعم في حفر الباطن](repair-madat-mtaam-hafar-albatin)
