@@ -13,3 +13,4 @@ Welcome to the repair-cleaning-hafar-albatin wiki!
 - [صيانة ثلاجات عرض ومحلات حفر الباطن](repair-thlajat-ard-wmhlat-hafar-albatin) — [https://top-cleaners.net/services/refrigerators/hafar-al-batin/](https://top-cleaners.net/services/refrigerators/hafar-al-batin/)
 - [تعبئة فريون ثلاجات حفر الباطن](tabyh-frywn-thlajat-hafar-albatin) — [https://top-cleaners.net/services/refrigerators/hafar-al-batin/](https://top-cleaners.net/services/refrigerators/hafar-al-batin/)
 - [تصليح غسالات في حفر الباطن](repair-ghsalat-hafar-albatin) — [https://top-cleaners.net/services/washing-machines/hafar-al-batin/](https://top-cleaners.net/services/washing-machines/hafar-al-batin/)
+- [فني صيانة غسالات اتوماتيك بحفر الباطن](technician-repair-ghsalat-atwmatyk-hafar-albatin) — [https://top-cleaners.net/services/washing-machines/hafar-al-batin/](https://top-cleaners.net/services/washing-machines/hafar-al-batin/)

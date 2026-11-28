@@ -14,3 +14,4 @@
 - [صيانة ثلاجات عرض ومحلات حفر الباطن](repair-thlajat-ard-wmhlat-hafar-albatin)
 - [تعبئة فريون ثلاجات حفر الباطن](tabyh-frywn-thlajat-hafar-albatin)
 - [تصليح غسالات في حفر الباطن](repair-ghsalat-hafar-albatin)
+- [فني صيانة غسالات اتوماتيك بحفر الباطن](technician-repair-ghsalat-atwmatyk-hafar-albatin)
