@@ -37,3 +37,4 @@
 - [شركة مكافحة فئران وقوارض حفر الباطن](control-fyran-rodents-hafar-albatin)
 - [شراء أثاث مستعمل في حفر الباطن](shra-furniture-mstaml-hafar-albatin)
 - [حقين شراء الأثاث المستعمل بحفر الباطن](hqyn-shra-furniture-mstaml-hafar-albatin)
+- [شراء مكيفات وأجهزة كهربائية مستعملة حفر الباطن](shra-ac-wajhzh-khrbayyh-mstamlh-hafar)
