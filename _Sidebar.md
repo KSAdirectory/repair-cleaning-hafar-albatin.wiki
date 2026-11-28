@@ -32,3 +32,4 @@
 - [جلي وتلميع رخام وبلاط حفر الباطن](polishing-wtlmya-marble-tiles-hafar-albatin)
 - [شركة مكافحة حشرات في حفر الباطن](pest-control-hafar-albatin)
 - [شركة رش مبيدات بحفر الباطن](rsh-mbydat-hafar-albatin)
+- [مكافحة النمل الأبيض والدفان حفر الباطن](control-ants-abyd-dfan-hafar-albatin)
