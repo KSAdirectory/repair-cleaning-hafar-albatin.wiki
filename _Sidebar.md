@@ -11,3 +11,4 @@
 - [تصليح مكيفات مركزية وسبليت بحفر الباطن](ac-repair-mrkzyh-wsblyt-hafar-albatin)
 - [تصليح ثلاجات في حفر الباطن](repair-thlajat-hafar-albatin)
 - [فني صيانة ثلاجات وفريزرات بحفر الباطن](technician-repair-thlajat-wfryzrat-hafar-albatin)
+- [صيانة ثلاجات عرض ومحلات حفر الباطن](repair-thlajat-ard-wmhlat-hafar-albatin)
