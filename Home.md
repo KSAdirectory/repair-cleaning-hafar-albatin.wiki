@@ -25,3 +25,4 @@ Welcome to the repair-cleaning-hafar-albatin wiki!
 - [تنظيف مداخن وهود المطاعم حفر الباطن](cleaning-mdakhn-whwd-mtaam-hafar-albatin) — [https://top-cleaners.net/services/restaurant-equipment/hafar-al-batin/](https://top-cleaners.net/services/restaurant-equipment/hafar-al-batin/)
 - [تصليح أفران وقلايات ومكاين ثلج حفر الباطن](repair-afran-wqlayat-wmkayn-thlj-hafar) — [https://top-cleaners.net/services/restaurant-equipment/hafar-al-batin/](https://top-cleaners.net/services/restaurant-equipment/hafar-al-batin/)
 - [شركة تنظيف منازل في حفر الباطن](cleaning-home-hafar-albatin) — [https://top-cleaners.net/services/home-cleaning/hafar-al-batin/](https://top-cleaners.net/services/home-cleaning/hafar-al-batin/)
+- [شركة تنظيف فلل وشقق بحفر الباطن](cleaning-villa-apartments-hafar-albatin) — [https://top-cleaners.net/services/home-cleaning/hafar-al-batin/](https://top-cleaners.net/services/home-cleaning/hafar-al-batin/)
