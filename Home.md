@@ -30,3 +30,4 @@ Welcome to the repair-cleaning-hafar-albatin wiki!
 - [تنظيف وتعقيم خزانات المياه بحفر الباطن](cleaning-sanitizing-tanks-water-hafar-albatin) — [https://top-cleaners.net/services/home-cleaning/hafar-al-batin/](https://top-cleaners.net/services/home-cleaning/hafar-al-batin/)
 - [جلي وتلميع رخام وبلاط حفر الباطن](polishing-wtlmya-marble-tiles-hafar-albatin) — [https://top-cleaners.net/services/home-cleaning/hafar-al-batin/](https://top-cleaners.net/services/home-cleaning/hafar-al-batin/)
 - [شركة مكافحة حشرات في حفر الباطن](pest-control-hafar-albatin) — [https://top-cleaners.net/services/pest-control/hafar-al-batin/](https://top-cleaners.net/services/pest-control/hafar-al-batin/)
+- [شركة رش مبيدات بحفر الباطن](rsh-mbydat-hafar-albatin) — [https://top-cleaners.net/services/pest-control/hafar-al-batin/](https://top-cleaners.net/services/pest-control/hafar-al-batin/)
