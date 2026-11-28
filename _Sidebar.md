@@ -10,3 +10,4 @@
 - [تعبئة فريون مكيفات حفر الباطن](tabyh-frywn-ac-hafar-albatin)
 - [تصليح مكيفات مركزية وسبليت بحفر الباطن](ac-repair-mrkzyh-wsblyt-hafar-albatin)
 - [تصليح ثلاجات في حفر الباطن](repair-thlajat-hafar-albatin)
+- [فني صيانة ثلاجات وفريزرات بحفر الباطن](technician-repair-thlajat-wfryzrat-hafar-albatin)
