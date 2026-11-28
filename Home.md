@@ -33,3 +33,4 @@ Welcome to the repair-cleaning-hafar-albatin wiki!
 - [شركة رش مبيدات بحفر الباطن](rsh-mbydat-hafar-albatin) — [https://top-cleaners.net/services/pest-control/hafar-al-batin/](https://top-cleaners.net/services/pest-control/hafar-al-batin/)
 - [مكافحة النمل الأبيض والدفان حفر الباطن](control-ants-abyd-dfan-hafar-albatin) — [https://top-cleaners.net/services/pest-control/hafar-al-batin/](https://top-cleaners.net/services/pest-control/hafar-al-batin/)
 - [مكافحة بق الفراش والصراصير بحفر الباطن](control-bedbug-frash-cockroach-hafar-albatin) — [https://top-cleaners.net/services/pest-control/hafar-al-batin/](https://top-cleaners.net/services/pest-control/hafar-al-batin/)
+- [شركة مكافحة فئران وقوارض حفر الباطن](control-fyran-rodents-hafar-albatin) — [https://top-cleaners.net/services/pest-control/hafar-al-batin/](https://top-cleaners.net/services/pest-control/hafar-al-batin/)
