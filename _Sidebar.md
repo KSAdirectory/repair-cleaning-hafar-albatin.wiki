@@ -27,3 +27,4 @@
 - [تصليح أفران وقلايات ومكاين ثلج حفر الباطن](repair-afran-wqlayat-wmkayn-thlj-hafar)
 - [شركة تنظيف منازل في حفر الباطن](cleaning-home-hafar-albatin)
 - [شركة تنظيف فلل وشقق بحفر الباطن](cleaning-villa-apartments-hafar-albatin)
+- [تنظيف كنب ومجالس بالبخار حفر الباطن](cleaning-sofa-majlis-bkhar-hafar-albatin)
