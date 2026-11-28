@@ -33,3 +33,4 @@
 - [شركة مكافحة حشرات في حفر الباطن](pest-control-hafar-albatin)
 - [شركة رش مبيدات بحفر الباطن](rsh-mbydat-hafar-albatin)
 - [مكافحة النمل الأبيض والدفان حفر الباطن](control-ants-abyd-dfan-hafar-albatin)
+- [مكافحة بق الفراش والصراصير بحفر الباطن](control-bedbug-frash-cockroach-hafar-albatin)
