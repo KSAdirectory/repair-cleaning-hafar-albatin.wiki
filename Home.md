@@ -17,3 +17,4 @@ Welcome to the repair-cleaning-hafar-albatin wiki!
 - [صيانة نشافات ملابس حفر الباطن](repair-nshafat-mlabs-hafar-albatin) — [https://top-cleaners.net/services/washing-machines/hafar-al-batin/](https://top-cleaners.net/services/washing-machines/hafar-al-batin/)
 - [إصلاح أعطال الغسالات الأوتوماتيكية حفر الباطن](aslah-aatal-ghsalat-awtwmatykyh-hafar-albatin) — [https://top-cleaners.net/services/washing-machines/hafar-al-batin/](https://top-cleaners.net/services/washing-machines/hafar-al-batin/)
 - [صيانة غرف تبريد وتجميد في حفر الباطن](repair-ghrf-tbryd-wtjmyd-hafar-albatin) — [https://top-cleaners.net/services/cold-rooms/hafar-al-batin/](https://top-cleaners.net/services/cold-rooms/hafar-al-batin/)
+- [إنشاء وتركيب غرف تبريد بحفر الباطن](ansha-installation-ghrf-tbryd-hafar-albatin) — [https://top-cleaners.net/services/cold-rooms/hafar-al-batin/](https://top-cleaners.net/services/cold-rooms/hafar-al-batin/)
