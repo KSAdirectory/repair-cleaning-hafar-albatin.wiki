@@ -6,3 +6,4 @@
 - [فني صيانة وتكييف وتنظيف بحفر الباطن](technician-ac-repair-cleaning-hafar-albatin)
 - [شركة صيانة مكيفات في حفر الباطن](ac-repair-hafar-albatin)
 - [غسيل مكيفات سبليت بحفر الباطن](ghsyl-ac-sblyt-hafar-albatin)
+- [فني تكييف وتبريد حفر الباطن](technician-ac-wtbryd-hafar-albatin)

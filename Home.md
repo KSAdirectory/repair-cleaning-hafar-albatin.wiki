@@ -5,3 +5,4 @@ Welcome to the repair-cleaning-hafar-albatin wiki!
 - [فني صيانة وتكييف وتنظيف بحفر الباطن](technician-ac-repair-cleaning-hafar-albatin) — [https://top-cleaners.net/cities/hafar-al-batin/](https://top-cleaners.net/cities/hafar-al-batin/)
 - [شركة صيانة مكيفات في حفر الباطن](ac-repair-hafar-albatin) — [https://top-cleaners.net/services/ac-maintenance/hafar-al-batin/](https://top-cleaners.net/services/ac-maintenance/hafar-al-batin/)
 - [غسيل مكيفات سبليت بحفر الباطن](ghsyl-ac-sblyt-hafar-albatin) — [https://top-cleaners.net/services/ac-maintenance/hafar-al-batin/](https://top-cleaners.net/services/ac-maintenance/hafar-al-batin/)
+- [فني تكييف وتبريد حفر الباطن](technician-ac-wtbryd-hafar-albatin) — [https://top-cleaners.net/services/ac-maintenance/hafar-al-batin/](https://top-cleaners.net/services/ac-maintenance/hafar-al-batin/)
