@@ -19,3 +19,4 @@ Welcome to the repair-cleaning-hafar-albatin wiki!
 - [صيانة غرف تبريد وتجميد في حفر الباطن](repair-ghrf-tbryd-wtjmyd-hafar-albatin) — [https://top-cleaners.net/services/cold-rooms/hafar-al-batin/](https://top-cleaners.net/services/cold-rooms/hafar-al-batin/)
 - [إنشاء وتركيب غرف تبريد بحفر الباطن](ansha-installation-ghrf-tbryd-hafar-albatin) — [https://top-cleaners.net/services/cold-rooms/hafar-al-batin/](https://top-cleaners.net/services/cold-rooms/hafar-al-batin/)
 - [فني غرف تبريد للمطاعم والمستودعات حفر الباطن](technician-ghrf-tbryd-llmtaam-mstwdaat-hafar) — [https://top-cleaners.net/services/cold-rooms/hafar-al-batin/](https://top-cleaners.net/services/cold-rooms/hafar-al-batin/)
+- [تصليح وحدات تبريد وكمبروسر حفر الباطن](repair-whdat-tbryd-wkmbrwsr-hafar-albatin) — [https://top-cleaners.net/services/cold-rooms/hafar-al-batin/](https://top-cleaners.net/services/cold-rooms/hafar-al-batin/)
